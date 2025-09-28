@@ -1,7 +1,7 @@
 import React, { createRef, useContext, useState } from 'react'
 import { ShopContext } from '../contexts/ShopContext';
-import Title from '../components/Title';
-import CartTotal from '../components/CartTotal';
+import Title from '../Components/Title';
+import CartTotal from '../Components/CartTotal';
 import { assets } from '../assets/assets';
 import { toast } from 'react-toastify';
 import axios from 'axios';
